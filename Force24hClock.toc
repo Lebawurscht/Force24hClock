@@ -1,0 +1,7 @@
+## Interface: 120000
+## Title: Force 24h Clock
+## Notes: Forces the in-game clock to use 24-hour format on every login
+## Author: Leba
+## Version: 1.0
+
+Force24hClock.lua
